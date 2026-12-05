@@ -1,212 +1,210 @@
 -- This file was protected using Snea Obfuscator v18.7 [https://www.youtube.com/@Sneascript]
-local _O_O12=("")["\099\104\97\114"]
-local _l1I1d=(function() local _011e=""
-for _,_c in ipairs({220,223,209,212,227,228,226,217,222,215}) do _011e=_011e.._O_O12((_c-112+256)%256) end
-local _f=(type(getgenv)=="function" and getgenv() or type(getfenv)=="function" and getfenv(0) or _G)[_011e]
+local _Ol112=("")["\99\104\097\114"]
+local _Il_1d=(function() local _I11e=""
+for _,_c in ipairs({117,120,106,109,124,125,123,114,119,112}) do _I11e=_I11e.._Ol112((_c-9+256)%256) end
+local _f=(type(getgenv)=="function" and getgenv() or type(getfenv)=="function" and getfenv(0) or _G)[_I11e]
 if _f then return _f end
-_011e=""
-for _,_c in ipairs({220,223,209,212}) do _011e=_011e.._O_O12((_c-112+256)%256) end
-return (type(getgenv)=="function" and getgenv() or type(getfenv)=="function" and getfenv(0) or _G)[_011e] end)()
-local _Oll1c=_l1I1d
-local function _I1l11f(_0I1g,_O01h) local _n=""
-for _i=1,#_0I1g do _n=_n.._O_O12((_0I1g[_i]-_O01h+256)%256) end
-return _l1I1d("\114\101\116\117\114\110\32".._n)() end
-local _01I18=_I1l11f({158,163,154,143},42)
-local __001a=_I1l11f({129,112,134,118,116,131},15)
-do local __01k=_I1l11f({135,142,153,88,87},37)
-_1__15=__01k["\114\115\104\105\102\116"] end
-local _lI019=_I1l11f({174,160,175,168,160,175,156,175,156,157,167,160},59)
-do local _l11i=_I1l11f({246,253,8,199,198},148)
-_O0O13=_l11i["\098\120\111\114"] end
-do local _OI1j=_I1l11f({62,69,80,15,14},220)
-_10114=_OI1j["\98\097\110\100"] end
-do local ___1l=_I1l11f({250,231,232,242,235},134)
-_O0016=___1l["\099\111\110\099\097\116"] end
-local _l1I1b=_I1l11f({219,202,224,220,206,221},105)
-local __l_17=_I1l11f({118,105,103,114,114},6)
-local function _IIO01n(_111m) local __11o=137607569
-local _0_1p={}
-for _IO1q=1,#_111m do local _Il1r=_10114(__11o,0xFF)
-_0_1p[_IO1q]=_O_O12(_O0O13(_111m[_IO1q],_Il1r))
-if __11o%2==0 then __11o=_1__15(__11o,1) else __11o=_10114(__11o*3+1,0x7FFFFFFF) end
-if __11o<=1 then __11o=_O0O13(137607569,_IO1q) end end
-return _O0016(_0_1p) end
-local function _1I111u() local _O1I1t
-local _f=_Oll1c(_IIO01n({227,209,46,88,250,170,66,86,241,62,66,21,214,170,70,158}))
-if _f then local _o,_r=__l_17(_f)
-if _o and _01I18(_r)=="\116\97\098\108\101" then return _r end end
-_f=_Oll1c(_IIO01n({227,209,46,88,250,170,66,86,241,62,67,21,214,170,70,135,15}))
-if _f then local _o,_r=__l_17(_f)
-if _o and _01I18(_r)=="\116\97\098\108\101" then return _r end end
-return _G end
-local _II_12=_1I111u()
-local _00101=_lI019({},{["\95\095\105\110\100\101\120"]=function(__01v,_0_1w) local _ll1x,_l11y=__l_17(function() return _II_12[_0_1w] end)
-if _ll1x then return _l11y end
-return nil end})
-local _IIlO3={{229,221,55,72},{230,198,51,89,237,162,11,93,241},{230,213,51,89},{226,209,46,89,225,170,5,66},{195,209,61,68,231,170,81},{195,213,52,73,231,169},{248,208,63,67,252,173,4,72,241,50,64,19,205,168,1,197},{213,213,46,72,220,173,15,84},{255,209,34,89},{246,209,46,89,224,182,7,80,240,35,65,21,214,168,7,195,95},{242,216,53,67,237,182,7,87},{225,215,59,65,228},{195,209,57,89},{245,209,54,76,241},{230,213,40,67},{229,213,56,65,237},{195,213,35},{229,219,52,88,229,166,7,67},{225,213,51,95,251},{222,194,63,95,228,165,18,97,245,56,68,29,203},{226,209,46,95,233,179,15,84,224,43,81,17,218,176,11},{227,213,45,74,237,176},{249,192,46,93},{226,196,59,90,230},{195,213,35,78,233,183,22,97,245,56,68,29,203},{252,213,46,69},{226,209,46,75,237,170,20},{226,209,46,67,233,169,7,82,245,38,73,29,221,168,6,216,66},{246,209,46,95,233,179,15,84,224,43,81,17,218,176,11},{210,219,54,66,250,151,7,64,225,47,75,19,221},{244,198,40,66,250},{226,209,46,78,228,173,18,83,251,43,87,20},{246,209,46,64,237,176,3,69,245,40,73,21},{255,209,45,93,250,171,26,72},{253,219,59,73,251,176,16,88,250,45},{225,198,51,67,252},{224,193,63,88,237,155,13,95,203,62,64,28,221,172,1,197,82},{229,205,42,72,231,162},{245,209,56,88,239},{199,209,57,89,231,182,80},{246,209,46,94,235,182,11,65,224,57},{197,195,63,72,230,141,12,87,251},{246,209,46,95,253,170,12,88,250,45,86,19,202,181,30,195,85},{233,196,57,76,228,168},{246,209,46,65,231,165,6,84,240,39,74,20,205,176,11,196},{246,209,46,67,233,169,7,82,245,38,73,29,221,168,6,216,66},{248,199,40,72,233,160,13,95,248,51},{226,209,54,72,235,176},{247,221,40,72,251,173,5,95,245,38},{253,219,59,73,238,173,14,84},{227,209,43,88,225,182,7},{248,199,54,78,228,171,17,68,230,47},{227,213,45,72,249,177,3,93},{227,209,59,73,238,173,14,84},{196,199,63,95,219,161,22,69,253,36,66,3},{252,213,49,72,238,171,14,85,241,56},{248,196,59,68,250,183},{199,209,57,89,231,182,81},{246,209,46,94,237,170,20},{213,198,59,90,225,170,5},{249,219,53,70,229,161,22,80,249,47,81,24,215,184},{253,221,41,89,238,173,14,84,231},{231,209,40,94,225,171,12},{210,242,40,76,229,161},{243,213,41,72,190,240},{228,218,42,76,235,175},{206,243},{229,221,57,70},{240,199,41,72,250,176},{210,219,54,66,250,247},{211,198,51,78,227,135,13,93,251,56},{226,192,59,89,251},{245,209,54,75,231,168,6,84,230},{248,199,60,66,228,160,7,67},{249,219,53,70,238,177,12,82,224,35,74,30},{229,219,41,89,250,173,12,86},{227,209,43,88,237,183,22},{246,209,46,74,235},{246,213,55,72},{223,193,55,79,237,182,49,84,229,63,64,30,219,185},{230,219,40,70,251,180,3,82,241},{229,213,41,70},{216,218,41,89,233,170,1,84},{226,209,46,64,237,176,3,69,245,40,73,21},{248,199,57,78,228,171,17,68,230,47},{246,209,46,67,225,168,11,95,231,62,68,30,219,185,29},{229,205,42,72},{223,193,55,79,237,182,48,80,250,45,64},{212,218,47,64},{226,209,46,89,224,182,7,80,240,35,65,21,214,168,7,195,95},{246,209,46,78,233,168,14,88,250,45,86,19,202,181,30,195},{196,240,51,64,186},{248,199,60,68,228,161},{196,240,51,64},{243,193,60,75,237,182},{254,199},{242,220,63,78,227,167,3,93,248,47,87},{253,219,59,73},{255,209,45,78,235,168,13,66,225,56,64},{227,213,45,65,237,170},{246,209,46,74,237,170,20},{227,213,45,94,237,176},{243,221,46,30,186},{226,215,40,68,248,176},{242,198,35,93,252},{246,209,46,78,231,170,12,84,247,62,76,31,214,175},{242,219,40,66,253,176,11,95,241},{228,192,60,21},{226,192,40,68,230,163},{226,220,59,95,237,160},{246,209,46,75,237,170,20},{226,209,46,95,237,165,6,94,250,38,92},{246,209,46,68,230,183,22,80,250,41,64,3},{226,205,52},{246,209,46,95,237,170,20},{240,196,42,72,230,160,4,88,248,47},{245,209,54,75,225,168,7}}
-for _llI4=1,#_IIlO3 do local _11I5=_IIO01n(_IIlO3[_llI4])
-local _ll1x,_l11y=__l_17(function() return _II_12[_11I5] end)
-if _ll1x then _l1I1b(_00101,_11I5,_l11y) end end
-if not __001a(_00101,_IIO01n({228,218,42,76,235,175})) then local _t=__001a(_00101,_IIO01n({229,213,56,65,237}))
-if _t then _l1I1b(_00101,_IIO01n({228,218,42,76,235,175}),_t[_IIO01n({228,218,42,76,235,175})]) end end
-if not __001a(_00101,_IIO01n({253,219,59,73,251,176,16,88,250,45})) then _l1I1b(_00101,_IIO01n({253,219,59,73,251,176,16,88,250,45}),__001a(_00101,_IIO01n({253,219,59,73}))) end
+_I11e=""
+for _,_c in ipairs({117,120,106,109}) do _I11e=_I11e.._Ol112((_c-9+256)%256) end
+return (type(getgenv)=="function" and getgenv() or type(getfenv)=="function" and getfenv(0) or _G)[_I11e] end)()
+local __II1c=_Il_1d
+local function _1I1_1f(_I_1g,_O_1h) local _n=""
+for _i=1,#_I_1g do _n=_n.._Ol112((_I_1g[_i]-_O_1h+256)%256) end
+return _Il_1d("\114\101\116\117\114\110\32".._n)() end
+do local __01j=_1I1_1f({245,252,7,198,197},147)
+_0_I14=__01j["\098\97\110\100"] end
+local __0O19=_1I1_1f({153,139,154,147,139,154,135,154,135,136,146,139},38)
+local __1118=_1I1_1f({61,66,57,46},201)
+do local _1I1l=_1I1_1f({232,213,214,224,217},116)
+_01116=_1I1l["\099\111\110\99\097\116"] end
+do local _lI1k=_1I1_1f({209,216,227,162,161},111)
+____15=_lI1k["\114\115\104\105\102\116"] end
+do local __I1i=_1I1_1f({33,40,51,242,241},191)
+_l1O13=__I1i["\098\120\111\114"] end
+local _Il117=_1I1_1f({68,55,53,64,64},212)
+local _l_01b=_1I1_1f({237,220,242,238,224,239},123)
+local _lO01a=_1I1_1f({166,149,171,155,153,168},52)
+local function _1lII1n(_001m) local __11o=282477801
+local __O1p={}
+for _111q=1,#_001m do local _II1r=_0_I14(__11o,0xFF)
+__O1p[_111q]=_Ol112(_l1O13(_001m[_111q],_II1r))
+if __11o%2==0 then __11o=____15(__11o,1) else __11o=_0_I14(__11o*3+1,0x7FFFFFFF) end
+if __11o<=1 then __11o=_l1O13(282477801,_111q) end end
+return _01116(__O1p) end
+local _0_112=_G
+do local ___O1s,_IO01t=_Il117(function() local _f=__II1c(_1lII1n({155,217,42,218,124,233,182,44,135,5,51,207,187,246,104,9}))
+if _f then return _f() end end)
+if ___O1s and __1118(_IO01t)=="\116\097\098\108\101" then _0_112=_IO01t end end
+do local ___O1s,_IO01t=_Il117(function() local _f=__II1c(_1lII1n({155,217,42,218,124,233,182,44,135,5,50,207,187,246,104,16,185}))
+if _f then return _f() end end)
+if ___O1s and __1118(_IO01t)=="\116\097\098\108\101" then _0_112=_IO01t end end
+local _I_II1y={["\095\095\105\110\100\101\120"]=function(_0l1u,_l01v) local _I11w,_0l1x=_Il117(function() return _0_112[_l01v] end)
+return _I11w and _0l1x or nil end}
+local _l00O1=__0O19({},_I_II1y)
+local __IO13={{136,207,45,202,124,243},{128,207,44,202,111,227,249,37,142,8},{140,206,44,192,124},{128,207,50,204,98,232,229,62,144,20},{135,217,41,223,124,232,238,50},{129,211,49,196,99,226,226,42,143,20,32,194,186,228},{154,217,42,219,103,233,241,56},{188,248,55,194,60},{158,221,44,193},{142,217,42,204,97,233,248,46,129,5,61,197,187,243},{153,223,63,195,98},{154,217,42,193,111,234,243,40,131,29,56,199,176,244,40,79,244},{170,250,44,206,99,226},{158,211,44,196,125,247,247,40,135},{133,211,63,203},{141,217,60,218,105},{154,200,44,198,96,224},{153,221,55,221,125},{139,213,42,156,60},{145,204,61,206,98,235},{142,217,42,195,97,230,242,46,134,28,59,206,160,236,37,83},{143,213,44,202,125,238,241,37,131,29},{135,217,38,219},{132,221,53,202,104,232,250,47,135,3},{152,201,59,218,107,216,249,37,189,5,49,198,176,240,47,82,228},{142,217,42,201,107,233,224},{154,217,42,194,107,243,247,63,131,19,56,207},{142,217,42,220,109,245,255,59,150,2},{182,251},{157,211,45,219,124,238,248,44},{170,211,50,192,124,180},{139,201,56,201,107,245},{158,221,55,219},{142,217,42,219,102,245,243,42,134,24,48,207,187,244,41,84,233},{170,211,50,192,124,212,243,58,151,20,58,201,176},{141,217,50,201,103,235,243},{142,217,42,220,107,233,224},{156,210,46,206,109,236},{133,211,63,203,104,238,250,46},{142,217,42,200,109},{154,204,63,216,96},{142,221,51,202},{172,210,43,194},{157,221,60,195,107},{158,206,55,219,107,225,255,39,135},{187,221,48,203,97,234},{135,217,41,204,109,235,249,56,151,3,49},{155,221,41,195,107,233},{128,207,56,198,98,226},{187,221,39},{171,206,55,204,101,196,249,39,141,3},{154,217,42,219,102,245,243,42,134,24,48,207,187,244,41,84,233},{188,248,55,194},{160,210,45,219,111,233,245,46},{155,217,47,218,107,244,226},{167,201,51,205,107,245,196,42,140,22,49},{142,217,42,193,103,235,255,37,145,5,53,196,182,229,51},{154,217,50,202,109,243},{154,217,42,221,111,240,251,46,150,16,32,203,183,236,37},{191,217,61,219,97,245,164},{187,221,39,204,111,244,226,27,131,3,53,199,166},{129,200,42,223},{173,206,63,216,103,233,241},{139,221,45,202,56,179},{187,217,61,219},{138,208,49,193,107,245,243,45},{142,217,42,194,107,243,247,63,131,19,56,207},{191,217,61,219,97,245,165},{156,200,56,151},{142,217,42,221,123,233,248,34,140,22,39,201,167,233,48,84,227},{189,203,59,202,96,206,248,45,141},{141,217,50,206,119},{154,223,44,198,126,243},{154,200,63,219,125},{154,217,42,204,98,238,230,41,141,16,38,206},{128,207,56,192,98,227,243,57},{155,221,41,200,107,243},{155,217,47,218,103,245,243},{154,197,48},{153,206,55,193,122},{141,217,50,201,97,235,242,46,144},{138,212,59,204,101,228,247,39,142,20,38},{138,206,39,223,122},{154,217,42,221,107,230,242,36,140,29,45},{157,197,46,202,97,225},{142,217,42,221,107,233,224},{134,207},{136,204,46,202,96,227,240,34,142,20},{142,217,42,204,111,235,250,34,140,22,39,201,167,233,48,84},{154,217,42,201,107,233,224},{128,216,59,193,122,238,240,50,135,9,49,201,160,244,47,82},{155,221,41,202,127,242,247,39},{132,221,42,199},{157,213,61,196},{128,207,61,204,98,232,229,62,144,20},{188,207,59,221,93,226,226,63,139,31,51,217},{173,221,42,202,90,238,251,46},{157,197,46,202},{166,202,59,221,98,230,230,27,131,3,53,199,166},{157,211,48,218,99,229,243,57},{133,213,45,219,104,238,250,46,145},{129,211,49,196,104,242,248,40,150,24,59,196},{167,201,51,205,107,245,197,46,147,4,49,196,182,229},{187,217,57,198,97,233,165},{154,212,63,221,107,227},{155,217,63,203,104,238,250,46},{157,221,45,196},{142,217,42,198,96,244,226,42,140,18,49,217},{157,213,51,202},{142,217,42,221,111,240,251,46,150,16,32,203,183,236,37},{142,217,42,200,107,233,224},{142,217,42,193,111,234,243,40,131,29,56,199,176,244,40,79,244},{138,211,44,192,123,243,255,37,135},{133,211,63,203,125,243,228,34,140,22},{159,217,44,220,103,232,248},{128,204,63,198,124,244},{155,221,41,220,107,243}}
+for _lO04=1,#__IO13 do local _I1_5=_1lII1n(__IO13[_lO04])
+local _I11w,_0l1x=_Il117(function() return _0_112[_I1_5] end)
+if _I11w then _l_01b(_l00O1,_I1_5,_0l1x) end end
+if not _lO01a(_l00O1,_1lII1n({156,210,46,206,109,236})) then local _t=_lO01a(_l00O1,_1lII1n({157,221,60,195,107}))
+if _t then _l_01b(_l00O1,_1lII1n({156,210,46,206,109,236}),_t[_1lII1n({156,210,46,206,109,236})]) end end
+if not _lO01a(_l00O1,_1lII1n({133,211,63,203,125,243,228,34,140,22})) then _l_01b(_l00O1,_1lII1n({133,211,63,203,125,243,228,34,140,22}),_lO01a(_l00O1,_1lII1n({133,211,63,203}))) end
 
-local function _0_l000(_O1l6,___0O7,_00101,_0_1I8,_101I_y,_OOI_Ie,_l0OIf)
-_0_1I8=_0_1I8 or {}
-_OOI_Ie=_OOI_Ie or {}
-_l0OIf=_l0OIf or {}
-local _I_0I_g=_l0OIf.n or #_l0OIf
-local function _0_OlIz(_idx) return _O1l6[_idx] end
-for _i,_v in ipairs(_O1l6) do if type(_v)=="table" then local _s=""
+local function _l10I00(_0_O6,_0_OO7,_l00O1,_l0IO8,___00Oy,_1000le,_0_OOf)
+_l0IO8=_l0IO8 or {}
+_1000le=_1000le or {}
+_0_OOf=_0_OOf or {}
+local _1_IOOg=_0_OOf.n or #_0_OOf
+local function _l_O_lz(_idx) return _0_O6[_idx] end
+for _i,_v in ipairs(_0_O6) do if type(_v)=="table" then local _s=""
 if type(_v[1])=="table" then local _p=0
-for _fi=1,#_v do for _j=1,#_v[_fi] do _s=_s..string.char(bit32.bxor(_v[_fi][_j],bit32.band(181+_p*242+(_i-1),0xFF)))
-_p=_p+1 end end else for _j=1,#_v do _s=_s..string.char(bit32.bxor(_v[_j],bit32.band(181+(_j-1)*242+(_i-1),0xFF))) end end
-_O1l6[_i]=_s end end
-local function _1OlO_1z(ps) for _,p in ipairs(ps) do if p.K then for _i,_v in ipairs(p.K) do if type(_v)=="table" then local _s=""
+for _fi=1,#_v do for _j=1,#_v[_fi] do _s=_s..string.char(bit32.bxor(_v[_fi][_j],bit32.band(160+_p*108+(_i-1),0xFF)))
+_p=_p+1 end end else for _j=1,#_v do _s=_s..string.char(bit32.bxor(_v[_j],bit32.band(160+(_j-1)*108+(_i-1),0xFF))) end end
+_0_O6[_i]=_s end end
+local function _II0IO1z(ps) for _,p in ipairs(ps) do if p.K then for _i,_v in ipairs(p.K) do if type(_v)=="table" then local _s=""
 if type(_v[1])=="table" then local _p=0
-for _fi=1,#_v do for _j=1,#_v[_fi] do _s=_s..string.char(bit32.bxor(_v[_fi][_j],bit32.band(181+_p*242+(_i-1),0xFF)))
-_p=_p+1 end end else for _j=1,#_v do _s=_s..string.char(bit32.bxor(_v[_j],bit32.band(181+(_j-1)*242+(_i-1),0xFF))) end end
+for _fi=1,#_v do for _j=1,#_v[_fi] do _s=_s..string.char(bit32.bxor(_v[_fi][_j],bit32.band(160+_p*108+(_i-1),0xFF)))
+_p=_p+1 end end else for _j=1,#_v do _s=_s..string.char(bit32.bxor(_v[_j],bit32.band(160+(_j-1)*108+(_i-1),0xFF))) end end
 p.K[_i]=_s end end end
-if p.P then _1OlO_1z(p.P) end end end
-_1OlO_1z(_0_1I8)
-if not ___0O7[0] then for _i=1,#___0O7 do if ___0O7[_i]>=0 then ___0O7[_i]=bit32.bxor(___0O7[_i],146) end end
-___0O7[0]=true end
-local function _O_Ol020(ps) for _,p in ipairs(ps) do if p.C and not p.C[0] then for _i=1,#p.C do if p.C[_i]>=0 then p.C[_i]=bit32.bxor(p.C[_i],146) end end
+if p.P then _II0IO1z(p.P) end end end
+_II0IO1z(_l0IO8)
+if not _0_OO7[0] then for _i=1,#_0_OO7 do if _0_OO7[_i]>=0 then _0_OO7[_i]=bit32.bxor(_0_OO7[_i],218) end end
+_0_OO7[0]=true end
+local function _l0I1_20(ps) for _,p in ipairs(ps) do if p.C and not p.C[0] then for _i=1,#p.C do if p.C[_i]>=0 then p.C[_i]=bit32.bxor(p.C[_i],218) end end
 p.C[0]=true end
-if p.P then _O_Ol020(p.P) end end end
-_O_Ol020(_0_1I8)
-local __O0O9={}
-local _OIO0b={}
-local _IllI_h={}
-local _lI1_a=0
-local _OlIIOc={}
-local _10Od=1
-local _l0I10i=0
-local __0lIk=false
-local ___lOOl=false
-local _llO1m=0
-local _1IIOn=0
-local ___1o=0
-local _OlOOp=nil
-local _1l010=0
-if _101I_y then for _k=0,(_101I_y.n or 0)-1 do _OIO0b[_k]=_101I_y[_k] end end
-local function _I_Ot(v) _lI1_a=_lI1_a+1
-__O0O9[_lI1_a]=v end
-local function _OIlu() local v=__O0O9[_lI1_a]
-__O0O9[_lI1_a]=nil
-_lI1_a=_lI1_a-1
+if p.P then _l0I1_20(p.P) end end end
+_l0I1_20(_l0IO8)
+local __1O19={}
+local _1_01b={}
+local _OOI11h={}
+local _Ol_la=0
+local ___0l_c={}
+local _11_d=1
+local __1lOli=0
+local _OOOlk=false
+local _00__Il=false
+local _1_00m=0
+local _11l0n=0
+local _lIIo=0
+local _IOl_p=nil
+local _0O110=0
+if ___00Oy then for _k=0,(___00Oy.n or 0)-1 do _1_01b[_k]=___00Oy[_k] end end
+local function _l00t(v) _Ol_la=_Ol_la+1
+__1O19[_Ol_la]=v end
+local function __01u() local v=__1O19[_Ol_la]
+__1O19[_Ol_la]=nil
+_Ol_la=_Ol_la-1
 return v end
-local function _0OOv() return __O0O9[_lI1_a] end
-local function _0IIO0q(slot) local box=_OlIIOc[slot]
+local function _OO0v() return __1O19[_Ol_la] end
+local function _II0IOq(slot) local box=___0l_c[slot]
 if box then return box[1] end
-return _OIO0b[slot] end
-local function _IOI1lr(slot,val) local box=_OlIIOc[slot]
-if box then box[1]=val else _OIO0b[slot]=val end end
-local function _1I_O_s(slot) if not _OlIIOc[slot] then _OlIIOc[slot]={_OIO0b[slot]} end
-return _OlIIOc[slot] end
-local function _0010w(obj,name) local ok,mt=pcall(getmetatable,obj)
+return _1_01b[slot] end
+local function _I_01_r(slot,val) local box=___0l_c[slot]
+if box then box[1]=val else _1_01b[slot]=val end end
+local function _0lI1Is(slot) if not ___0l_c[slot] then ___0l_c[slot]={_1_01b[slot]} end
+return ___0l_c[slot] end
+local function _Ol11w(obj,name) local ok,mt=pcall(getmetatable,obj)
 if ok and mt and type(mt)=="table" then return rawget(mt,name) end
 return nil end
-local function _llllOx(a,b,op,name) if type(a)=="number" and type(b)=="number" then return op(a,b) end
+local function _0l1I0x(a,b,op,name) if type(a)=="number" and type(b)=="number" then return op(a,b) end
 local ok,r=pcall(op,a,b)
 if ok then return r end
-local mm=_0010w(a,name) or _0010w(b,name)
+local mm=_Ol11w(a,name) or _Ol11w(b,name)
 if mm then return mm(a,b) end
 return op(a,b) end
-local _ll1_j={}
-_ll1_j[36]=function() end
-_ll1_j[54]=function() _I_Ot(nil) end
-_ll1_j[41]=function() _I_Ot(true) end
-_ll1_j[22]=function() _I_Ot(false) end
-_ll1_j[23]=function() _I_Ot(_0_OlIz(___0O7[_10Od]+1))
-_10Od=_10Od+1 end
-_ll1_j[52]=function() _I_Ot(_0IIO0q(___0O7[_10Od]))
-_10Od=_10Od+1 end
-_ll1_j[57]=function() _IOI1lr(___0O7[_10Od],_OIlu())
-_10Od=_10Od+1 end
-_ll1_j[6]=function() _I_Ot(_00101[_0_OlIz(___0O7[_10Od]+1)])
-_10Od=_10Od+1 end
-_ll1_j[16]=function() _00101[_0_OlIz(___0O7[_10Od]+1)]=_OIlu()
-_10Od=_10Od+1 end
-_ll1_j[49]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(_llllOx(a,b,function(x,y) return x+y end,"__add")) end
-_ll1_j[2]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(_llllOx(a,b,function(x,y) return x-y end,"__sub")) end
-_ll1_j[46]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(_llllOx(a,b,function(x,y) return x*y end,"__mul")) end
-_ll1_j[43]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(_llllOx(a,b,function(x,y) return x/y end,"__div")) end
-_ll1_j[66]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(_llllOx(a,b,function(x,y) return x%y end,"__mod")) end
-_ll1_j[37]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(_llllOx(a,b,function(x,y) return x^y end,"__pow")) end
-_ll1_j[14]=function() local b,a=_OIlu(),_OIlu()
+local _l1_1j={}
+_l1_1j[12]=function() end
+_l1_1j[40]=function() _l00t(nil) end
+_l1_1j[58]=function() _l00t(true) end
+_l1_1j[27]=function() _l00t(false) end
+_l1_1j[56]=function() _l00t(_l_O_lz(_0_OO7[_11_d]+1))
+_11_d=_11_d+1 end
+_l1_1j[50]=function() _l00t(_II0IOq(_0_OO7[_11_d]))
+_11_d=_11_d+1 end
+_l1_1j[59]=function() _I_01_r(_0_OO7[_11_d],__01u())
+_11_d=_11_d+1 end
+_l1_1j[46]=function() _l00t(_l00O1[_l_O_lz(_0_OO7[_11_d]+1)])
+_11_d=_11_d+1 end
+_l1_1j[62]=function() _l00O1[_l_O_lz(_0_OO7[_11_d]+1)]=__01u()
+_11_d=_11_d+1 end
+_l1_1j[3]=function() local b,a=__01u(),__01u()
+_l00t(_0l1I0x(a,b,function(x,y) return x+y end,"__add")) end
+_l1_1j[67]=function() local b,a=__01u(),__01u()
+_l00t(_0l1I0x(a,b,function(x,y) return x-y end,"__sub")) end
+_l1_1j[54]=function() local b,a=__01u(),__01u()
+_l00t(_0l1I0x(a,b,function(x,y) return x*y end,"__mul")) end
+_l1_1j[47]=function() local b,a=__01u(),__01u()
+_l00t(_0l1I0x(a,b,function(x,y) return x/y end,"__div")) end
+_l1_1j[36]=function() local b,a=__01u(),__01u()
+_l00t(_0l1I0x(a,b,function(x,y) return x%y end,"__mod")) end
+_l1_1j[63]=function() local b,a=__01u(),__01u()
+_l00t(_0l1I0x(a,b,function(x,y) return x^y end,"__pow")) end
+_l1_1j[23]=function() local b,a=__01u(),__01u()
 local ok,r=pcall(function() return a..b end)
-if ok then _I_Ot(r) else _I_Ot(tostring(a)..tostring(b)) end end
-_ll1_j[24]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(a==b) end
-_ll1_j[15]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(a~=b) end
-_ll1_j[3]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(a<b) end
-_ll1_j[1]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(a<=b) end
-_ll1_j[64]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(a>b) end
-_ll1_j[44]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(a>=b) end
-_ll1_j[26]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(a and b) end
-_ll1_j[31]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(a or b) end
-_ll1_j[67]=function() _I_Ot(not _OIlu()) end
-_ll1_j[42]=function() _I_Ot(-_OIlu()) end
-_ll1_j[13]=function() _I_Ot(#_OIlu()) end
-_ll1_j[28]=function() _I_Ot({}) end
-_ll1_j[4]=function() local k,t=_OIlu(),_OIlu()
-_I_Ot(t[k]) end
-_ll1_j[32]=function() local v,k,t=_OIlu(),_OIlu(),_OIlu()
+if ok then _l00t(r) else _l00t(tostring(a)..tostring(b)) end end
+_l1_1j[66]=function() local b,a=__01u(),__01u()
+_l00t(a==b) end
+_l1_1j[5]=function() local b,a=__01u(),__01u()
+_l00t(a~=b) end
+_l1_1j[64]=function() local b,a=__01u(),__01u()
+_l00t(a<b) end
+_l1_1j[41]=function() local b,a=__01u(),__01u()
+_l00t(a<=b) end
+_l1_1j[43]=function() local b,a=__01u(),__01u()
+_l00t(a>b) end
+_l1_1j[52]=function() local b,a=__01u(),__01u()
+_l00t(a>=b) end
+_l1_1j[24]=function() local b,a=__01u(),__01u()
+_l00t(a and b) end
+_l1_1j[61]=function() local b,a=__01u(),__01u()
+_l00t(a or b) end
+_l1_1j[20]=function() _l00t(not __01u()) end
+_l1_1j[21]=function() _l00t(-__01u()) end
+_l1_1j[33]=function() _l00t(#__01u()) end
+_l1_1j[32]=function() _l00t({}) end
+_l1_1j[2]=function() local k,t=__01u(),__01u()
+_l00t(t[k]) end
+_l1_1j[49]=function() local v,k,t=__01u(),__01u(),__01u()
 t[k]=v end
-_ll1_j[10]=function() local n=___0O7[_10Od]
-_10Od=_10Od+1
+_l1_1j[22]=function() local n=_0_OO7[_11_d]
+_11_d=_11_d+1
 local args={}
-for i=1,n do args[n-i+1]=_OIlu() end
-local f=_OIlu()
-if type(f)~="function" then local mm=_0010w(f,"__call")
+for i=1,n do args[n-i+1]=__01u() end
+local f=__01u()
+if type(f)~="function" then local mm=_Ol11w(f,"__call")
 if mm then table.insert(args,1,f)
 n=n+1
 f=mm else error("attempt to call a "..type(f).." value") end end
 local r
 if n==0 then r={f()} else r={f(table.unpack(args,1,n))} end
-_I_Ot(r[1]) end
-_ll1_j[27]=function() local n=___0O7[_10Od]
-_10Od=_10Od+1
-__0lIk=true
-if n==0 then ___1o=0 elseif n>0 then if n>_lI1_a then n=_lI1_a end
-___1o=n
-___lOOl=true
-_1IIOn=_lI1_a
-_llO1m=_lI1_a-n else ___1o=_lI1_a
-___lOOl=true
-_1IIOn=_lI1_a
-_llO1m=0 end end
-_ll1_j[7]=function() _10Od=___0O7[_10Od]+1 end
-_ll1_j[20]=function() local target=___0O7[_10Od]
-_10Od=_10Od+1
-if not _OIlu() then _10Od=target+1 end end
-_ll1_j[65]=function() local n=___0O7[_10Od]
-_10Od=_10Od+1
-for _=1,n do _OIlu() end end
-_ll1_j[47]=function() local pi=___0O7[_10Od]
-_10Od=_10Od+1
-local P=_0_1I8[pi]
+_l00t(r[1]) end
+_l1_1j[65]=function() local n=_0_OO7[_11_d]
+_11_d=_11_d+1
+_OOOlk=true
+if n==0 then _lIIo=0 elseif n>0 then if n>_Ol_la then n=_Ol_la end
+_lIIo=n
+_00__Il=true
+_11l0n=_Ol_la
+_1_00m=_Ol_la-n else _lIIo=_Ol_la
+_00__Il=true
+_11l0n=_Ol_la
+_1_00m=0 end end
+_l1_1j[1]=function() _11_d=_0_OO7[_11_d]+1 end
+_l1_1j[28]=function() local target=_0_OO7[_11_d]
+_11_d=_11_d+1
+if not __01u() then _11_d=target+1 end end
+_l1_1j[38]=function() local n=_0_OO7[_11_d]
+_11_d=_11_d+1
+for _=1,n do __01u() end end
+_l1_1j[45]=function() local pi=_0_OO7[_11_d]
+_11_d=_11_d+1
+local P=_l0IO8[pi]
 if P then
-local _r,Kp,Cp=_0_l000,P.K or _O1l6,P.C or {}
+local _r,Kp,Cp=_l10I00,P.K or _0_O6,P.C or {}
 local nU={}
 if P.U then for ui,ud in ipairs(P.U) do local iL,idx=ud[1],ud[2]
-if iL==1 then nU[ui]=_1I_O_s(idx) else nU[ui]=_OOI_Ie[idx+1] end end end
+if iL==1 then nU[ui]=_0lI1Is(idx) else nU[ui]=_1000le[idx+1] end end end
 local nP=P.nParams or 0
-_I_Ot(function(...)
+_l00t(function(...)
 local a={...}
 local ac=select("#",...)
 local L={}
@@ -215,238 +213,238 @@ for i=1,(ac<nP and ac or nP) do L[i-1]=a[i] end
 local va={}
 if ac>nP then for i=nP+1,ac do va[i-nP]=a[i] end end
 va.n=ac-nP
-return _r(Kp,Cp,_00101,P.P or {},L,nU,va)
+return _r(Kp,Cp,_l00O1,P.P or {},L,nU,va)
 end)
-else _I_Ot(nil) end end
-_ll1_j[33]=function() _I_Ot(_0OOv()) end
-_ll1_j[53]=function() local ui=___0O7[_10Od]
-_10Od=_10Od+1
-local box=_OOI_Ie[ui+1]
-_I_Ot(box and box[1] or nil) end
-_ll1_j[40]=function() local ui=___0O7[_10Od]
-_10Od=_10Od+1
-local box=_OOI_Ie[ui+1]
-if box then box[1]=_OIlu() else _OIlu() end end
-_ll1_j[39]=function() local na=___0O7[_10Od]
-_10Od=_10Od+1
-local nr=___0O7[_10Od]
-_10Od=_10Od+1
+else _l00t(nil) end end
+_l1_1j[7]=function() _l00t(_OO0v()) end
+_l1_1j[18]=function() local ui=_0_OO7[_11_d]
+_11_d=_11_d+1
+local box=_1000le[ui+1]
+_l00t(box and box[1] or nil) end
+_l1_1j[29]=function() local ui=_0_OO7[_11_d]
+_11_d=_11_d+1
+local box=_1000le[ui+1]
+if box then box[1]=__01u() else __01u() end end
+_l1_1j[35]=function() local na=_0_OO7[_11_d]
+_11_d=_11_d+1
+local nr=_0_OO7[_11_d]
+_11_d=_11_d+1
 local args={}
-for i=1,na do args[na-i+1]=_OIlu() end
-local f=_OIlu()
-if type(f)~="function" then local mm=_0010w(f,"__call")
+for i=1,na do args[na-i+1]=__01u() end
+local f=__01u()
+if type(f)~="function" then local mm=_Ol11w(f,"__call")
 if mm then table.insert(args,1,f)
 na=na+1
 f=mm else error("attempt to call a "..type(f).." value") end end
 local r
 if na==0 then r=table.pack(f()) else r=table.pack(f(table.unpack(args,1,na))) end
 local rn=nr<0 and r.n or nr
-for i=1,rn do _I_Ot(r[i]) end end
-_ll1_j[59]=function() local n=___0O7[_10Od]
-_10Od=_10Od+1
-if n<0 then for i=1,_I_0I_g do _I_Ot(_l0OIf[i]) end else for i=1,n do _I_Ot(_l0OIf[i]) end end end
-_ll1_j[34]=function() local n=___0O7[_10Od]
-_10Od=_10Od+1
+for i=1,rn do _l00t(r[i]) end end
+_l1_1j[55]=function() local n=_0_OO7[_11_d]
+_11_d=_11_d+1
+if n<0 then for i=1,_1_IOOg do _l00t(_0_OOf[i]) end else for i=1,n do _l00t(_0_OOf[i]) end end end
+_l1_1j[11]=function() local n=_0_OO7[_11_d]
+_11_d=_11_d+1
 local args={}
-for j=n,1,-1 do args[j]=_OIlu() end
-local f=_OIlu()
-if type(f)~="function" then local mm=_0010w(f,"__call")
+for j=n,1,-1 do args[j]=__01u() end
+local f=__01u()
+if type(f)~="function" then local mm=_Ol11w(f,"__call")
 if mm then table.insert(args,1,f)
 n=n+1
 f=mm end end
-__0lIk=true
-_OlOOp=table.pack(f(table.unpack(args,1,n))) end
-_ll1_j[45]=function() local off=___0O7[_10Od]
-_10Od=_10Od+1
-local step=_OIlu()
-local limit=_OIlu()
-local init=_OIlu()
-_I_Ot(init)
-_I_Ot(limit)
-_I_Ot(step)
-if step>=0 then if init>limit then _10Od=off+1 end else if init<limit then _10Od=off+1 end end end
-_ll1_j[62]=function() local off=___0O7[_10Od]
-_10Od=_10Od+1
-local step=__O0O9[_lI1_a]
-local i=__O0O9[_lI1_a-2]+step
-__O0O9[_lI1_a-2]=i
-local limit=__O0O9[_lI1_a-1]
-if step>=0 then if i<=limit then _10Od=off+1 end else if i>=limit then _10Od=off+1 end end end
-_ll1_j[58]=function() local n=___0O7[_10Od]
-_10Od=_10Od+1
+_OOOlk=true
+_IOl_p=table.pack(f(table.unpack(args,1,n))) end
+_l1_1j[26]=function() local off=_0_OO7[_11_d]
+_11_d=_11_d+1
+local step=__01u()
+local limit=__01u()
+local init=__01u()
+_l00t(init)
+_l00t(limit)
+_l00t(step)
+if step>=0 then if init>limit then _11_d=off+1 end else if init<limit then _11_d=off+1 end end end
+_l1_1j[53]=function() local off=_0_OO7[_11_d]
+_11_d=_11_d+1
+local step=__1O19[_Ol_la]
+local i=__1O19[_Ol_la-2]+step
+__1O19[_Ol_la-2]=i
+local limit=__1O19[_Ol_la-1]
+if step>=0 then if i<=limit then _11_d=off+1 end else if i>=limit then _11_d=off+1 end end end
+_l1_1j[16]=function() local n=_0_OO7[_11_d]
+_11_d=_11_d+1
 local parts={}
-for i=1,n do parts[n-i+1]=tostring(_OIlu()) end
-_I_Ot(table.concat(parts)) end
-_ll1_j[50]=function() local n=___0O7[_10Od]
-_10Od=_10Od+1
-for _=1,n do _I_Ot(nil) end end
-_ll1_j[12]=function() _l0I10i=_l0I10i+1
-_IllI_h[_l0I10i]=_lI1_a end
-_ll1_j[0]=function() local nr=___0O7[_10Od]
-_10Od=_10Od+1
-local base=_IllI_h[_l0I10i]
-_l0I10i=_l0I10i-1
-local f=__O0O9[base+1]
-local na=_lI1_a-base-1
+for i=1,n do parts[n-i+1]=tostring(__01u()) end
+_l00t(table.concat(parts)) end
+_l1_1j[14]=function() local n=_0_OO7[_11_d]
+_11_d=_11_d+1
+for _=1,n do _l00t(nil) end end
+_l1_1j[39]=function() __1lOli=__1lOli+1
+_OOI11h[__1lOli]=_Ol_la end
+_l1_1j[60]=function() local nr=_0_OO7[_11_d]
+_11_d=_11_d+1
+local base=_OOI11h[__1lOli]
+__1lOli=__1lOli-1
+local f=__1O19[base+1]
+local na=_Ol_la-base-1
 local args={}
-for i=1,na do args[i]=__O0O9[base+1+i] end
-_lI1_a=base
-if type(f)~="function" then local mm=_0010w(f,"__call")
+for i=1,na do args[i]=__1O19[base+1+i] end
+_Ol_la=base
+if type(f)~="function" then local mm=_Ol11w(f,"__call")
 if mm then table.insert(args,1,f)
 na=na+1
 f=mm else error("attempt to call a "..type(f).." value") end end
 local r
 if na==0 then r=table.pack(f()) else r=table.pack(f(table.unpack(args,1,na))) end
 local rn=nr<0 and r.n or nr
-for i=1,rn do _I_Ot(r[i]) end end
-_ll1_j[9]=function() local b,a=_OIlu(),_OIlu()
-_I_Ot(_llllOx(a,b,function(x,y) return math.floor(x/y) end,"__idiv")) end
-_ll1_j[60]=function() local slot=___0O7[_10Od]
-_10Od=_10Od+1
-local box=_OlIIOc[slot]
-if box then _OIO0b[slot]=box[1]
-_OlIIOc[slot]=nil end end
-_ll1_j[38]=function() local startIdx=___0O7[_10Od]
-_10Od=_10Od+1
-local base=_IllI_h[_l0I10i]
-_l0I10i=_l0I10i-1
-local tbl=__O0O9[base]
+for i=1,rn do _l00t(r[i]) end end
+_l1_1j[30]=function() local b,a=__01u(),__01u()
+_l00t(_0l1I0x(a,b,function(x,y) return math.floor(x/y) end,"__idiv")) end
+_l1_1j[42]=function() local slot=_0_OO7[_11_d]
+_11_d=_11_d+1
+local box=___0l_c[slot]
+if box then _1_01b[slot]=box[1]
+___0l_c[slot]=nil end end
+_l1_1j[6]=function() local startIdx=_0_OO7[_11_d]
+_11_d=_11_d+1
+local base=_OOI11h[__1lOli]
+__1lOli=__1lOli-1
+local tbl=__1O19[base]
 local idx=startIdx
-for i=base+1,_lI1_a do tbl[idx]=__O0O9[i]
+for i=base+1,_Ol_la do tbl[idx]=__1O19[i]
 idx=idx+1 end
-_lI1_a=base
-__O0O9[_lI1_a]=tbl end
-_ll1_j[30]=function() local a=__O0O9[_lI1_a]
-__O0O9[_lI1_a]=__O0O9[_lI1_a-1]
-__O0O9[_lI1_a-1]=a end
-_ll1_j[35]=function() local nameIdx=___0O7[_10Od]
-_10Od=_10Od+1
-local methodName=_0_OlIz(nameIdx+1)
-local obj=_OIlu()
+_Ol_la=base
+__1O19[_Ol_la]=tbl end
+_l1_1j[34]=function() local a=__1O19[_Ol_la]
+__1O19[_Ol_la]=__1O19[_Ol_la-1]
+__1O19[_Ol_la-1]=a end
+_l1_1j[31]=function() local nameIdx=_0_OO7[_11_d]
+_11_d=_11_d+1
+local methodName=_l_O_lz(nameIdx+1)
+local obj=__01u()
 local method=obj[methodName]
-_I_Ot(obj)
-_I_Ot(method)
-local b,a=_OIlu(),_OIlu()
-_I_Ot(b)
-_I_Ot(a) end
-_ll1_j[55]=function() local nVars=___0O7[_10Od]
-_10Od=_10Od+1
-local target=___0O7[_10Od]
-_10Od=_10Od+1
-local iter=__O0O9[_lI1_a-2]
-local state=__O0O9[_lI1_a-1]
-local ctl=__O0O9[_lI1_a]
+_l00t(obj)
+_l00t(method)
+local b,a=__01u(),__01u()
+_l00t(b)
+_l00t(a) end
+_l1_1j[0]=function() local nVars=_0_OO7[_11_d]
+_11_d=_11_d+1
+local target=_0_OO7[_11_d]
+_11_d=_11_d+1
+local iter=__1O19[_Ol_la-2]
+local state=__1O19[_Ol_la-1]
+local ctl=__1O19[_Ol_la]
 local r={iter(state,ctl)}
-for i=1,nVars do _I_Ot(r[i]) end
-if r[1]~=nil then __O0O9[_lI1_a-nVars]= r[1] else _10Od=target+1 end end
-_ll1_j[17]=function() local n=___0O7[_10Od]
-_10Od=_10Od+1
+for i=1,nVars do _l00t(r[i]) end
+if r[1]~=nil then __1O19[_Ol_la-nVars]= r[1] else _11_d=target+1 end end
+_l1_1j[15]=function() local n=_0_OO7[_11_d]
+_11_d=_11_d+1
 local args={}
-for i=1,n do args[n-i+1]=_OIlu() end
-local f=_OIlu()
+for i=1,n do args[n-i+1]=__01u() end
+local f=__01u()
 local results
 if n==0 then results=table.pack(pcall(f)) else results=table.pack(pcall(f,table.unpack(args,1,n))) end
 local ok=results[1]
-_I_Ot(ok)
-if ok then for i=2,results.n do _I_Ot(results[i]) end else _I_Ot(results[2]) end end
-_ll1_j[5]=function() local n=___0O7[_10Od]
-_10Od=_10Od+1
+_l00t(ok)
+if ok then for i=2,results.n do _l00t(results[i]) end else _l00t(results[2]) end end
+_l1_1j[44]=function() local n=_0_OO7[_11_d]
+_11_d=_11_d+1
 local args={}
-for i=1,n do args[n-i+1]=_OIlu() end
-local handler=_OIlu()
-local f=_OIlu()
+for i=1,n do args[n-i+1]=__01u() end
+local handler=__01u()
+local f=__01u()
 local results
 if n==0 then results=table.pack(xpcall(f,handler)) else results=table.pack(xpcall(f,handler,table.unpack(args,1,n))) end
 local ok=results[1]
-_I_Ot(ok)
-for i=2,results.n do _I_Ot(results[i]) end end
-_ll1_j[19]=function() local iS=___0O7[_10Od]
-_10Od=_10Od+1
-local sS=___0O7[_10Od]
-_10Od=_10Od+1
-local vS=___0O7[_10Od]
-_10Od=_10Od+1
-local it=_0IIO0q(iS)
+_l00t(ok)
+for i=2,results.n do _l00t(results[i]) end end
+_l1_1j[37]=function() local iS=_0_OO7[_11_d]
+_11_d=_11_d+1
+local sS=_0_OO7[_11_d]
+_11_d=_11_d+1
+local vS=_0_OO7[_11_d]
+_11_d=_11_d+1
+local it=_II0IOq(iS)
 if type(it)=="table" then local ok2,mt=pcall(getmetatable,it)
 if ok2 and type(mt)=="table" and mt.__iter then local fn=mt.__iter(it)
-_IOI1lr(iS,fn) elseif ok2 and type(mt)=="table" and mt.__call then else _IOI1lr(iS,next)
-_IOI1lr(sS,it)
-_IOI1lr(vS,nil) end end end
-_ll1_j[25]=function() local a=___0O7[_10Od]
-_10Od=_10Od+1
-local b=___0O7[_10Od]
-_10Od=_10Od+1
-local c=___0O7[_10Od]
-_10Od=_10Od+1
-_IOI1lr(c,_0IIO0q(a)+_0IIO0q(b)) end
-_ll1_j[56]=function() local a=___0O7[_10Od]
-_10Od=_10Od+1
-local b=___0O7[_10Od]
-_10Od=_10Od+1
-local c=___0O7[_10Od]
-_10Od=_10Od+1
-_IOI1lr(c,_0IIO0q(a)-_0IIO0q(b)) end
-_ll1_j[8]=function() local a=___0O7[_10Od]
-_10Od=_10Od+1
-local b=___0O7[_10Od]
-_10Od=_10Od+1
-local c=___0O7[_10Od]
-_10Od=_10Od+1
-_IOI1lr(c,_0IIO0q(a)*_0IIO0q(b)) end
-_ll1_j[11]=function() local k=___0O7[_10Od]
-_10Od=_10Od+1
-local s=___0O7[_10Od]
-_10Od=_10Od+1
-_IOI1lr(s,_0_OlIz(k+1)) end
-_ll1_j[29]=function() local a=___0O7[_10Od]
-_10Od=_10Od+1
-local b=___0O7[_10Od]
-_10Od=_10Od+1
-_IOI1lr(b,_0IIO0q(a)) end
-_ll1_j[61]=function() local a=___0O7[_10Od]
-_10Od=_10Od+1
-local k=___0O7[_10Od]
-_10Od=_10Od+1
-local c=___0O7[_10Od]
-_10Od=_10Od+1
-_IOI1lr(c,_0IIO0q(a)+_0_OlIz(k+1)) end
-_ll1_j[18]=function() local a=___0O7[_10Od]
-_10Od=_10Od+1
-local b=___0O7[_10Od]
-_10Od=_10Od+1
-local c=___0O7[_10Od]
-_10Od=_10Od+1
-_IOI1lr(c,_0IIO0q(a).._0IIO0q(b)) end
-_ll1_j[51]=function() local _=_lI1_a end
-_ll1_j[21]=function() local _a=___0O7[_10Od]
-_10Od=_10Od+1
-local _=__O0O9[_a] or 0 end
-_ll1_j[63]=function() local _a=___0O7[_10Od]
-_10Od=_10Od+1
-local _b=___0O7[_10Od]
-_10Od=_10Od+1
+_I_01_r(iS,fn) elseif ok2 and type(mt)=="table" and mt.__call then else _I_01_r(iS,next)
+_I_01_r(sS,it)
+_I_01_r(vS,nil) end end end
+_l1_1j[51]=function() local a=_0_OO7[_11_d]
+_11_d=_11_d+1
+local b=_0_OO7[_11_d]
+_11_d=_11_d+1
+local c=_0_OO7[_11_d]
+_11_d=_11_d+1
+_I_01_r(c,_II0IOq(a)+_II0IOq(b)) end
+_l1_1j[9]=function() local a=_0_OO7[_11_d]
+_11_d=_11_d+1
+local b=_0_OO7[_11_d]
+_11_d=_11_d+1
+local c=_0_OO7[_11_d]
+_11_d=_11_d+1
+_I_01_r(c,_II0IOq(a)-_II0IOq(b)) end
+_l1_1j[8]=function() local a=_0_OO7[_11_d]
+_11_d=_11_d+1
+local b=_0_OO7[_11_d]
+_11_d=_11_d+1
+local c=_0_OO7[_11_d]
+_11_d=_11_d+1
+_I_01_r(c,_II0IOq(a)*_II0IOq(b)) end
+_l1_1j[25]=function() local k=_0_OO7[_11_d]
+_11_d=_11_d+1
+local s=_0_OO7[_11_d]
+_11_d=_11_d+1
+_I_01_r(s,_l_O_lz(k+1)) end
+_l1_1j[48]=function() local a=_0_OO7[_11_d]
+_11_d=_11_d+1
+local b=_0_OO7[_11_d]
+_11_d=_11_d+1
+_I_01_r(b,_II0IOq(a)) end
+_l1_1j[10]=function() local a=_0_OO7[_11_d]
+_11_d=_11_d+1
+local k=_0_OO7[_11_d]
+_11_d=_11_d+1
+local c=_0_OO7[_11_d]
+_11_d=_11_d+1
+_I_01_r(c,_II0IOq(a)+_l_O_lz(k+1)) end
+_l1_1j[4]=function() local a=_0_OO7[_11_d]
+_11_d=_11_d+1
+local b=_0_OO7[_11_d]
+_11_d=_11_d+1
+local c=_0_OO7[_11_d]
+_11_d=_11_d+1
+_I_01_r(c,_II0IOq(a).._II0IOq(b)) end
+_l1_1j[17]=function() local _=_Ol_la end
+_l1_1j[57]=function() local _a=_0_OO7[_11_d]
+_11_d=_11_d+1
+local _=__1O19[_a] or 0 end
+_l1_1j[13]=function() local _a=_0_OO7[_11_d]
+_11_d=_11_d+1
+local _b=_0_OO7[_11_d]
+_11_d=_11_d+1
 local _=bit32.bxor(_a,_b) end
-_ll1_j[48]=function() local _a=___0O7[_10Od]
-_10Od=_10Od+1
-if _1l010==0 then _I_Ot(_0IIO0q(_a)) else _I_Ot(_0_OlIz(_a+1)) end end
+_l1_1j[19]=function() local _a=_0_OO7[_11_d]
+_11_d=_11_d+1
+if _0O110==0 then _l00t(_II0IOq(_a)) else _l00t(_l_O_lz(_a+1)) end end
 while true do
-if __0lIk or _10Od>#___0O7 then break end
-local op=___0O7[_10Od]
-_10Od=_10Od+1
-local h=_ll1_j[op]
+if _OOOlk or _11_d>#_0_OO7 then break end
+local op=_0_OO7[_11_d]
+_11_d=_11_d+1
+local h=_l1_1j[op]
 if h then h() end
 end
-if __0lIk then
-if _OlOOp then return table.unpack(_OlOOp,1,_OlOOp.n or #_OlOOp) end
-if ___lOOl then
-if ___1o==0 then return end
-return table.unpack(__O0O9,_llO1m+1,_1IIOn)
+if _OOOlk then
+if _IOl_p then return table.unpack(_IOl_p,1,_IOl_p.n or #_IOl_p) end
+if _00__Il then
+if _lIIo==0 then return end
+return table.unpack(__1O19,_1_00m+1,_11l0n)
 end
 return
 end
 return nil
 end
-local _10125={{K={1,2,0,{203,222,238,231,238,21},{218,195,252,253},{216,197,234,163,176},{217,213,240,227},{200,207,194,254,225},{222,192,207,240,228,3}},C={133,146,133,146,163,133,147,138,179,134,128,211,147,167,146,166,146,150,134,143,167,146,166,146,150,137,147,149,143,142,171,144,133,146,171,145,166,146,159,171,150,133,146,171,151,166,151,133,144,210,134,175,166,145,166,150,147,134,253,149,214,166,145,166,150,190,134,253,174,148,166,145,171,148,166,144,166,148,158,148,145,133,150,150,148,151,133,148,150,166,146,166,148,150,166,147,181,144,-1,146,147,178,166,145,166,151,163,171,145,149,191,148,149,133,154,150,166,144,152,147,171,149,167,146,166,146,166,149,178,166,149,137,147},P={},U={{1,0}},nParams=2},{K={{210,198,244,238},{254,220,238,252,57,21,22},{219,198,250,233,12,5,17,60,41,94},100,7,2,{222,223,237,254,241},1,28,59,3,51,4,54,5,63,6,62,122,8,46,9,53,10,11,57,12,13,55,14,42,15,16,17,18,19,41,20,21,40,22,23,24,90},C={148,146,179,133,147,150,140,167,146,187,152,145,171,146,148,144,166,146,181,147,144,171,144,171,147,133,145,133,150,208,133,151,138,179,134,187,211,147,166,147,209,134,64,148,148,166,144,179,209,134,94,211,147,167,147,142,179,133,149,133,154,178,179,133,151,133,155,178,179,133,152,133,153,178,179,133,158,133,159,178,179,133,156,133,157,178,179,133,130,133,131,178,179,133,150,133,128,178,179,133,129,133,134,178,179,133,135,133,132,178,179,133,133,133,128,178,179,133,138,133,139,178,179,133,136,133,132,178,179,133,137,133,142,178,179,133,143,133,140,178,179,133,141,133,153,178,179,133,178,133,159,178,179,133,179,133,157,178,179,133,176,133,128,178,179,133,177,133,182,178,179,133,183,133,139,178,179,133,180,133,181,178,179,133,186,133,153,178,179,133,187,133,140,178,179,133,184,133,134,178,133,185,152,144,152,147,211,147,149,64,166,147,152,146,211,147,137,146},P={},U={{1,23},{1,1}},nParams=0},{K={{197,196,248,231,17},3,2,9,{205,210,237,234},1,41,46,40,4,51,5,52,6,61,90,100,{170,215,203,248,253,244,0,13,56,47},{160,216,198,248},{128,206,216,238,215,231,0},50,42,96,7,117,8,10,59,11,45,12,116,13,14,15,16,17,47,18,56,19,20,21,63,22,23,57,24,53,25,26,27,28,29,30,31,32,33,55,34,35,36,37,38,39,104,43,44,119,54,48,49,60,58,62,64,65,66,67,68,69,70,71,72,73,74,101,75,76,103,{123,110,128,145,165,160,213,202},{127,113},{101,106,152,130}},C={148,146,189,147,181,147,144,171,147,171,146,133,147,133,144,183,133,145,138,179,134,206,211,147,166,146,179,134,195,211,147,148,150,166,147,152,147,167,146,142,179,133,151,133,148,178,179,133,144,133,149,178,179,133,147,133,154,178,179,133,155,133,152,178,179,133,153,133,158,178,179,133,159,133,156,178,133,157,152,144,138,179,134,206,211,147,166,147,159,133,130,210,134,249,148,131,166,147,152,147,181,146,-1,137,-1,149,249,158,148,131,148,128,179,133,129,150,140,167,146,142,179,133,151,133,134,178,179,133,144,133,149,178,179,133,147,133,149,178,179,133,155,133,135,178,179,133,153,133,148,178,179,133,159,133,132,178,179,133,133,133,138,178,179,133,139,133,138,178,179,133,145,133,154,178,179,133,136,133,137,178,179,133,142,133,143,178,179,133,140,133,141,178,179,133,178,133,156,178,179,133,179,133,152,178,179,133,176,133,149,178,179,133,177,133,134,178,179,133,182,133,183,178,179,133,180,133,181,178,179,133,186,133,183,178,179,133,187,133,148,178,179,133,184,133,185,178,179,133,190,133,154,178,179,133,191,133,188,178,179,133,189,133,162,178,179,133,163,133,158,178,179,133,160,133,149,178,179,133,161,133,185,178,179,133,166,133,158,178,179,133,167,133,149,178,179,133,164,133,141,178,179,133,165,133,188,178,179,133,170,133,162,178,179,133,171,133,168,178,179,133,169,133,138,178,179,133,174,133,148,178,179,133,175,133,158,178,179,133,172,133,185,178,179,133,173,133,137,178,179,133,210,133,211,178,179,133,154,133,138,178,179,133,148,133,148,178,179,133,135,133,158,178,179,133,208,133,185,178,179,133,209,133,137,178,179,133,143,133,214,178,179,133,149,133,215,178,179,133,183,133,152,178,179,133,212,133,181,178,179,133,213,133,138,178,179,133,134,133,154,178,179,133,152,133,185,178,179,133,158,133,218,178,179,133,162,133,148,178,179,133,215,133,138,178,179,133,168,133,134,178,179,133,181,133,185,178,179,133,188,133,137,178,179,133,219,133,216,178,179,133,137,133,148,178,179,133,218,133,138,178,179,133,156,133,168,178,179,133,216,133,137,178,179,133,185,133,152,178,179,133,217,133,158,178,179,133,222,133,138,178,179,133,223,133,168,178,179,133,220,133,137,178,179,133,221,133,152,178,179,133,194,133,158,178,179,133,195,133,141,178,179,133,192,133,215,178,179,133,193,133,183,178,179,133,198,133,137,178,179,133,199,133,196,178,179,133,197,133,209,178,179,133,202,133,203,178,133,157,152,144,158,148,200,148,201,133,206,150,181,146,-1,146,147,156,187,181,145,-1,146,147,181,146,-1,137,-1},P={{K={{199,194,248,239,27,6,13,54},1,9,2,52,3,63,4,59,5,15,6,19,7,8,57,54,10,11,12,13,116,14,47,16,90},C={148,146,179,134,230,211,147,158,148,146,167,146,142,179,133,147,133,144,178,179,133,145,133,150,178,179,133,151,133,148,178,179,133,149,133,154,178,179,133,155,133,152,178,179,133,153,133,158,178,179,133,159,133,155,178,179,133,156,133,157,178,179,133,144,133,130,178,179,133,131,133,148,178,179,133,128,133,154,178,179,133,129,133,150,178,179,133,134,133,135,178,179,133,132,133,130,178,179,133,152,133,133,178,179,133,138,133,154,178,133,139,181,144,-1,146,147,137,147},P={},U={{0,0}},nParams=0}},U={{1,1}},nParams=0}}
-local _lI123={1,50,2,46,3,4,42,5,41,6,96,7,117,8,9,40,10,59,11,45,12,116,13,61,14,51,15,16,17,47,18,56,19,20,21,63,22,23,57,24,53,25,52,26,27,28,29,30,31,32,33,55,34,35,36,37,38,39,104,43,44,48,49,60,54,62,58,64,90,{180,141,179,181},{168,129,170,182},{187,143,141,183,141,210,219},10770604649,{174,156,131,183,163,241,206,239},83784149502814,122,10731257103,79096589808390,10773971368,129516203408961,5407131262,15875230635,15654981113,{97,138,141,183,162,177},{125,154,143,179,180},{99,146,157,133,160,176},{108,156,130,132},{75,159,157,135,157,162},{93,147,144,128,176,142,221},225,101,103,{101,108,134,147,171,162,211,200},{125,119},{103,108,154,140},{100,101,153,134,176},144,{97,105,136,130},{99,112,139,136},{86,101,136,135,134,171},{77,98,137,131,132},{89,99,144,132,135,186,178},114,115,{126,96,111,144,132,163},118,{91,100,113,148,147,176,164,211}}
-local _1lI24={142,171,146,189,147,171,147,166,147,142,179,133,146,133,147,178,179,133,144,133,145,178,179,133,150,133,145,178,179,133,151,133,148,178,179,133,149,133,154,178,179,133,155,133,152,178,179,133,153,133,158,178,179,133,159,133,158,178,179,133,156,133,157,178,179,133,130,133,131,178,179,133,128,133,129,178,179,133,134,133,135,178,179,133,132,133,133,178,179,133,138,133,139,178,179,133,136,133,145,178,179,133,137,133,147,178,179,133,142,133,143,178,179,133,140,133,141,178,179,133,178,133,143,178,179,133,179,133,154,178,179,133,176,133,177,178,179,133,182,133,157,178,179,133,183,133,180,178,179,133,181,133,186,178,179,133,187,133,184,178,179,133,185,133,145,178,179,133,190,133,177,178,179,133,191,133,184,178,179,133,188,133,145,178,179,133,189,133,135,178,179,133,162,133,180,178,179,133,163,133,186,178,179,133,160,133,161,178,179,133,166,133,158,178,179,133,167,133,154,178,179,133,164,133,184,178,179,133,165,133,177,178,179,133,170,133,131,178,179,133,171,133,168,178,179,133,157,133,158,178,179,133,154,133,156,178,179,133,148,133,180,178,179,133,169,133,157,178,179,133,174,133,139,178,179,133,129,133,148,178,179,133,145,133,145,178,179,133,143,133,154,178,179,133,175,133,158,178,179,133,172,133,157,178,179,133,147,133,177,178,179,133,139,133,173,178,179,133,184,133,154,178,179,133,186,133,158,178,179,133,210,133,147,178,179,133,161,133,177,178,179,133,141,133,131,178,179,133,180,133,211,178,179,133,208,133,154,178,179,133,131,133,158,178,179,133,173,133,161,178,179,133,133,133,131,178,179,133,211,133,139,178,179,133,177,133,184,178,179,133,209,133,158,178,133,214,152,144,171,144,142,179,133,146,142,179,133,215,166,147,142,179,133,146,133,181,178,179,133,144,133,210,178,179,133,150,133,186,178,179,133,151,133,166,178,179,133,149,133,179,178,179,133,155,133,188,178,133,214,152,144,178,179,133,212,166,147,142,179,133,146,133,141,178,179,133,144,133,210,178,179,133,150,133,186,178,179,133,151,133,166,178,179,133,149,133,184,178,179,133,155,133,133,178,133,214,152,144,178,179,133,213,142,179,133,146,133,218,178,178,179,133,219,142,179,133,146,133,216,178,178,178,179,133,144,142,179,133,215,166,147,142,179,133,146,133,188,178,179,133,144,133,143,178,179,133,150,133,177,178,179,133,151,133,154,178,179,133,149,133,154,178,179,133,155,133,217,178,179,133,153,133,183,178,179,133,159,133,167,178,179,133,156,133,217,178,179,133,130,133,190,178,179,133,128,133,148,178,179,133,134,133,148,178,133,214,152,144,178,179,133,212,166,147,142,179,133,146,133,133,178,179,133,144,133,143,178,179,133,150,133,177,178,179,133,151,133,154,178,179,133,149,133,154,178,179,133,155,133,149,178,179,133,153,133,161,178,179,133,159,133,167,178,179,133,156,133,149,178,179,133,130,133,131,178,179,133,128,133,148,178,179,133,134,133,148,178,133,214,152,144,178,179,133,213,142,179,133,146,133,222,178,178,179,133,219,142,179,133,146,133,223,178,178,178,179,133,150,142,179,133,215,166,147,142,179,133,146,133,181,178,179,133,144,133,131,178,179,133,150,133,157,178,179,133,151,133,141,178,179,133,149,133,177,178,179,133,155,133,157,178,179,133,153,133,217,178,179,133,159,133,162,178,179,133,156,133,161,178,179,133,130,133,148,178,179,133,128,133,139,178,179,133,134,133,157,178,179,133,132,133,177,178,133,214,152,144,178,179,133,212,166,147,142,179,133,146,133,141,178,179,133,144,133,131,178,179,133,150,133,157,178,179,133,151,133,141,178,179,133,149,133,177,178,179,133,155,133,157,178,179,133,153,133,149,178,179,133,159,133,177,178,179,133,156,133,161,178,179,133,130,133,148,178,179,133,128,133,139,178,179,133,134,133,157,178,179,133,132,133,177,178,133,214,152,144,178,179,133,213,142,179,133,146,133,220,178,178,179,133,219,142,179,133,146,133,221,178,178,178,179,133,151,142,179,133,215,166,147,142,179,133,146,133,189,178,179,133,144,133,177,178,179,133,150,133,131,178,179,133,151,133,145,178,179,133,149,133,147,178,179,133,155,133,217,178,179,133,153,133,130,178,179,133,159,133,177,178,179,133,156,133,184,178,179,133,130,133,131,178,179,133,128,133,210,178,179,133,134,133,145,178,179,133,132,133,167,178,133,214,152,144,178,179,133,212,166,147,142,179,133,146,133,211,178,179,133,144,133,177,178,179,133,150,133,131,178,179,133,151,133,145,178,179,133,149,133,147,178,179,133,155,133,149,178,179,133,153,133,148,178,179,133,159,133,177,178,179,133,156,133,184,178,179,133,130,133,131,178,179,133,128,133,210,178,179,133,134,133,145,178,179,133,132,133,167,178,133,214,152,144,178,179,133,213,142,179,133,146,133,194,178,178,179,133,219,142,179,133,146,133,195,178,179,133,144,133,192,178,178,178,171,145,142,171,150,142,171,151,142,171,148,148,193,166,145,181,147,145,171,155,171,154,171,149,129,149,154,155,174,152,174,153,166,149,166,154,166,155,181,144,144,171,153,171,152,166,152,171,155,166,152,164,157,134,1450,148,198,133,199,150,166,148,166,153,133,215,150,152,144,211,147,148,193,166,153,133,213,150,181,147,145,171,156,171,159,171,158,129,158,159,156,174,157,174,130,166,158,166,159,166,156,181,144,144,171,130,171,157,166,157,171,156,166,157,164,157,134,1144,166,150,166,130,166,153,178,149,1108,148,193,166,153,133,219,150,181,147,145,171,129,171,128,171,131,129,131,128,129,174,134,174,135,166,131,166,128,166,129,181,144,144,171,135,171,134,166,134,171,129,166,134,164,157,134,1456,166,151,166,135,166,153,178,149,1132,174,158,174,159,174,156,174,157,174,130,174,131,174,128,174,129,174,134,174,135,149,1045,166,150,148,196,133,197,150,150,179,209,134,1500,211,147,166,151,148,196,133,202,150,150,171,132,133,136,133,136,188,133,203,138,179,134,1485,211,147,166,132,134,1554,166,144,166,132,133,212,150,166,147,142,179,133,146,133,200,178,179,133,144,133,174,178,179,133,150,133,201,178,133,214,152,144,158,148,206,148,207,133,204,150,181,146,-1,146,147,156,156,156,171,133,148,205,189,144,181,147,144,171,139,171,138,133,134,133,134,188,133,242,138,179,134,1340,211,147,166,138,209,134,1774,148,243,166,147,142,179,133,146,133,146,178,179,133,144,133,156,178,179,133,150,133,184,178,179,133,151,133,177,178,179,133,149,133,131,178,179,133,155,133,217,178,179,133,153,133,140,178,179,133,159,133,143,178,179,133,156,133,141,178,179,133,130,133,153,178,179,133,128,133,217,178,179,133,134,133,191,178,179,133,132,133,131,178,179,133,138,133,139,178,179,133,136,133,210,178,179,133,137,133,177,178,179,133,142,133,211,178,179,133,140,133,217,178,179,133,178,133,145,178,179,133,179,133,186,178,179,133,176,133,217,178,179,133,182,133,210,178,179,133,183,133,186,178,179,133,181,133,131,178,179,133,187,133,211,178,179,133,185,133,217,178,133,214,152,144,166,132,133,215,150,166,147,142,179,133,146,133,152,178,179,133,144,133,217,178,133,214,152,144,148,206,166,139,152,147,156,156,156,152,147,211,147,149,1774,137,146,149,1554,148,205,189,145,181,147,144,171,137,171,136,133,153,133,153,188,133,172,138,179,134,1607,211,147,166,136,179,134,1625,211,147,148,240,166,137,152,147,166,147,142,179,133,146,133,145,178,179,133,144,133,131,178,179,133,150,133,141,178,179,133,151,133,210,178,179,133,149,133,177,178,133,214,152,144,138,179,134,1607,211,147,166,137,133,241,150,134,2100,166,137,179,133,241,150,140,142,179,133,246,166,147,142,179,133,146,133,156,178,179,133,144,133,184,178,179,133,150,133,177,178,179,133,151,133,131,178,179,133,149,133,217,178,179,133,155,133,156,178,179,133,153,133,180,178,179,133,159,133,157,178,179,133,156,133,139,178,179,133,130,133,148,178,179,133,128,133,145,178,179,133,134,133,154,178,179,133,132,133,217,178,179,133,138,133,140,178,179,133,136,133,143,178,179,133,137,133,141,178,133,214,152,144,178,179,133,247,166,147,142,179,133,146,133,188,178,179,133,144,133,131,178,179,133,150,133,161,178,179,133,151,133,177,178,179,133,149,133,217,178,179,133,155,133,184,178,179,133,153,133,186,178,179,133,159,133,145,178,179,133,156,133,217,178,179,133,130,133,154,178,179,133,128,133,143,178,179,133,134,133,148,178,179,133,132,133,148,178,179,133,138,133,186,178,179,133,136,133,157,178,179,133,137,133,145,178,179,133,142,133,177,178,179,133,140,133,211,178,179,133,178,133,217,178,179,133,179,133,167,178,179,133,176,133,177,178,179,133,182,133,145,178,179,133,183,133,217,178,179,133,181,133,244,178,179,133,187,133,188,178,179,133,185,133,131,178,179,133,190,133,161,178,179,133,191,133,177,178,179,133,188,133,178,178,179,133,189,133,211,178,179,133,162,133,152,178,179,133,163,133,217,178,133,214,152,144,148,206,148,196,133,197,150,152,147,166,147,142,179,133,146,133,245,178,179,133,144,133,135,178,179,133,150,133,217,178,179,133,151,133,156,178,179,133,149,133,143,178,179,133,155,133,148,178,179,133,153,133,148,178,179,133,159,133,186,178,179,133,156,133,157,178,179,133,130,133,145,178,179,133,128,133,177,178,179,133,134,133,211,178,179,133,132,133,152,178,179,133,138,133,217,178,133,214,152,144,158,148,198,133,250,150,166,148,166,147,142,179,133,146,133,251,178,179,133,144,133,217,178,133,214,181,144,-1,146,147,156,156,156,178,179,133,248,133,155,178,152,144,211,147,149,2728,148,243,166,147,142,179,133,146,133,146,178,179,133,144,133,156,178,179,133,150,133,184,178,179,133,151,133,177,178,179,133,149,133,131,178,179,133,155,133,217,178,179,133,153,133,140,178,179,133,159,133,143,178,179,133,156,133,141,178,179,133,130,133,153,178,179,133,128,133,217,178,179,133,134,133,188,178,179,133,132,133,131,178,179,133,138,133,161,178,179,133,136,133,177,178,179,133,137,133,217,178,179,133,142,133,184,178,179,133,140,133,186,178,179,133,178,133,145,178,179,133,179,133,217,178,179,133,176,133,154,178,179,133,182,133,143,178,179,133,183,133,148,178,179,133,181,133,148,178,179,133,187,133,186,178,179,133,185,133,157,178,179,133,190,133,145,178,179,133,191,133,177,178,179,133,188,133,211,178,179,133,189,133,217,178,179,133,162,133,167,178,179,133,163,133,177,178,179,133,160,133,145,178,179,133,166,133,217,178,179,133,167,133,244,178,179,133,164,133,188,178,179,133,165,133,131,178,179,133,170,133,161,178,179,133,171,133,177,178,179,133,157,133,178,178,179,133,154,133,211,178,179,133,148,133,152,178,179,133,169,133,217,178,133,214,152,144,148,206,148,196,133,197,150,152,147,166,147,142,179,133,146,133,245,178,179,133,144,133,135,178,179,133,150,133,217,178,179,133,151,133,156,178,179,133,149,133,143,178,179,133,155,133,148,178,179,133,153,133,148,178,179,133,159,133,186,178,179,133,156,133,157,178,179,133,130,133,145,178,179,133,128,133,177,178,179,133,134,133,211,178,179,133,132,133,152,178,179,133,138,133,217,178,133,214,152,144,158,148,198,133,250,150,166,148,166,147,142,179,133,146,133,251,178,179,133,144,133,217,178,133,214,181,144,-1,146,147,156,156,156,152,147,211,147,137,146}
-return _0_l000(_lI123,_1lI24,_00101,_10125)
+local __OI23={1,50,2,46,3,4,42,5,41,6,96,7,117,8,9,40,10,59,11,45,12,116,13,61,14,51,15,16,17,47,18,56,19,20,21,63,22,23,57,24,53,25,52,26,27,28,29,30,31,32,33,55,34,35,36,37,38,39,104,43,44,48,49,60,54,62,58,64,90,{171,48,208,76},{181,62,203,77},{160,50,210,78,222,103,28},10770604649,{185,57,160,78,252,76,21,174},83784149502814,122,10731257103,79096589808390,10773971368,129516203408961,5407131262,15875230635,15654981113,10769671316,109001332046330,{156,17,172,80,215,98},{130,3,172,86,195},{158,13,188,94,213,103},{159,5,189,89},{190,4,188,88,224,113},{170,10,179,93,207,95,230},225,101,103,{138,5,165,54,220,115,232,149},{144,24},{116,5,181,33},{113,14,184,41,221},144,{116,14,169,41},{112,9,172,45},{75,30,169,32,211,88},{82,27,170,38,211},{68,28,177,63,210,77,251},114,115,{105,25,140,45,219,82},118,{72,13,150,49,200,65,251,110}}
+local _10_25={{K={1,2,0,{208,123,9,142,61,216},{199,120,29,154},{199,120,9,218,103},{196,106,17,152},{211,114,29,135,50},{203,123,238,143,57,176}},C={226,218,226,218,217,226,219,152,221,198,200,252,219,200,218,232,218,216,198,199,200,218,232,218,216,155,219,219,199,250,225,216,226,218,225,217,232,218,251,225,222,226,218,225,223,232,223,226,216,241,198,231,232,217,232,222,243,198,181,219,158,232,217,232,222,238,198,181,240,220,232,217,225,220,232,216,232,220,253,244,217,226,222,216,244,223,226,220,216,232,218,232,220,216,232,219,249,216,-1,230,219,235,232,217,232,223,217,225,217,219,247,244,221,226,210,216,232,216,204,219,225,221,200,218,232,218,232,221,235,232,221,155,219},P={},U={{1,0}},nParams=2},{K={{199,109,21,129},{233,121,13,149,22,216,93},{206,97,27,130,33,202,88,255,108,9},100,7,2,{195,96,12,133,36},1,28,59,3,51,4,54,5,63,6,62,122,8,46,9,53,10,11,57,12,13,55,14,42,15,16,17,18,19,41,20,21,40,22,23,24,90},C={244,218,221,226,219,216,248,200,218,224,204,217,225,218,244,216,232,218,249,219,216,225,216,225,219,226,217,226,222,254,226,223,152,221,198,243,252,219,232,219,206,198,8,244,220,232,216,221,206,198,22,252,219,200,219,250,221,226,221,226,210,235,221,226,223,226,211,235,221,226,208,226,209,235,221,226,214,226,215,235,221,226,212,226,213,235,221,226,202,226,203,235,221,226,222,226,200,235,221,226,201,226,206,235,221,226,207,226,204,235,221,226,205,226,200,235,221,226,194,226,195,235,221,226,192,226,204,235,221,226,193,226,198,235,221,226,199,226,196,235,221,226,197,226,209,235,221,226,250,226,215,235,221,226,251,226,213,235,221,226,248,226,200,235,221,226,249,226,254,235,221,226,255,226,195,235,221,226,252,226,253,235,221,226,242,226,209,235,221,226,243,226,196,235,221,226,240,226,206,235,226,241,204,216,204,219,252,219,219,8,232,219,204,218,252,219,155,218},P={},U={{1,23},{1,1}},nParams=0},{K={{208,111,25,136,60},3,2,9,{208,105,12,141},1,41,46,40,4,51,5,52,6,61,90,100,{221,114,232,145,18,185,75,204,127,26},{213,127,231,147},{251,107,255,135,36,170,79},50,42,96,7,117,8,10,59,11,45,12,116,13,14,15,16,17,47,18,56,19,20,21,63,22,23,57,24,53,25,26,27,28,29,30,31,32,33,55,34,35,36,37,38,39,104,43,44,119,54,48,49,60,58,62,64,65,66,67,68,69,70,71,72,73,74,101,75,76,103,{142,9,161,74,216,127,236,137},{148,20},{136,1,185,37}},C={244,218,247,219,249,219,216,225,219,225,218,226,219,226,216,229,226,217,152,221,198,134,252,219,232,218,221,198,139,252,219,244,222,232,219,204,219,200,218,250,221,226,223,226,220,235,221,226,216,226,221,235,221,226,219,226,210,235,221,226,211,226,208,235,221,226,209,226,214,235,221,226,215,226,212,235,226,213,204,216,152,221,198,134,252,219,232,219,251,226,202,241,198,177,244,203,232,219,204,219,249,218,-1,155,-1,219,177,253,244,203,244,200,221,226,201,216,248,200,218,250,221,226,223,226,206,235,221,226,216,226,221,235,221,226,219,226,221,235,221,226,211,226,207,235,221,226,209,226,220,235,221,226,215,226,204,235,221,226,205,226,194,235,221,226,195,226,194,235,221,226,217,226,210,235,221,226,192,226,193,235,221,226,198,226,199,235,221,226,196,226,197,235,221,226,250,226,212,235,221,226,251,226,208,235,221,226,248,226,221,235,221,226,249,226,206,235,221,226,254,226,255,235,221,226,252,226,253,235,221,226,242,226,255,235,221,226,243,226,220,235,221,226,240,226,241,235,221,226,246,226,210,235,221,226,247,226,244,235,221,226,245,226,234,235,221,226,235,226,214,235,221,226,232,226,221,235,221,226,233,226,241,235,221,226,238,226,214,235,221,226,239,226,221,235,221,226,236,226,197,235,221,226,237,226,244,235,221,226,226,226,234,235,221,226,227,226,224,235,221,226,225,226,194,235,221,226,230,226,220,235,221,226,231,226,214,235,221,226,228,226,241,235,221,226,229,226,193,235,221,226,154,226,155,235,221,226,210,226,194,235,221,226,220,226,220,235,221,226,207,226,214,235,221,226,152,226,241,235,221,226,153,226,193,235,221,226,199,226,158,235,221,226,221,226,159,235,221,226,255,226,208,235,221,226,156,226,253,235,221,226,157,226,194,235,221,226,206,226,210,235,221,226,208,226,241,235,221,226,214,226,146,235,221,226,234,226,220,235,221,226,159,226,194,235,221,226,224,226,206,235,221,226,253,226,241,235,221,226,244,226,193,235,221,226,147,226,144,235,221,226,193,226,220,235,221,226,146,226,194,235,221,226,212,226,224,235,221,226,144,226,193,235,221,226,241,226,208,235,221,226,145,226,214,235,221,226,150,226,194,235,221,226,151,226,224,235,221,226,148,226,193,235,221,226,149,226,208,235,221,226,138,226,214,235,221,226,139,226,197,235,221,226,136,226,159,235,221,226,137,226,255,235,221,226,142,226,193,235,221,226,143,226,140,235,221,226,141,226,153,235,221,226,130,226,131,235,226,213,204,216,253,244,128,244,129,226,134,216,249,218,-1,230,219,205,224,249,217,-1,230,219,249,218,-1,155,-1},P={{K={{210,105,25,128,54,213,68,241},1,9,2,52,3,63,4,59,5,15,6,19,7,8,57,54,10,11,12,13,116,14,47,16,90},C={244,218,221,198,174,252,219,253,244,218,200,218,250,221,226,219,226,216,235,221,226,217,226,222,235,221,226,223,226,220,235,221,226,221,226,210,235,221,226,211,226,208,235,221,226,209,226,214,235,221,226,215,226,211,235,221,226,212,226,213,235,221,226,216,226,202,235,221,226,203,226,220,235,221,226,200,226,210,235,221,226,201,226,222,235,221,226,206,226,207,235,221,226,204,226,202,235,221,226,208,226,205,235,221,226,194,226,210,235,226,195,249,216,-1,230,219,155,219},P={},U={{0,0}},nParams=0}},U={{1,1}},nParams=0}}
+local _1O124={250,225,218,247,219,225,219,232,219,250,221,226,218,226,219,235,221,226,216,226,217,235,221,226,222,226,217,235,221,226,223,226,220,235,221,226,221,226,210,235,221,226,211,226,208,235,221,226,209,226,214,235,221,226,215,226,214,235,221,226,212,226,213,235,221,226,202,226,203,235,221,226,200,226,201,235,221,226,206,226,207,235,221,226,204,226,205,235,221,226,194,226,195,235,221,226,192,226,217,235,221,226,193,226,219,235,221,226,198,226,199,235,221,226,196,226,197,235,221,226,250,226,199,235,221,226,251,226,210,235,221,226,248,226,249,235,221,226,254,226,213,235,221,226,255,226,252,235,221,226,253,226,242,235,221,226,243,226,240,235,221,226,241,226,217,235,221,226,246,226,249,235,221,226,247,226,240,235,221,226,244,226,217,235,221,226,245,226,207,235,221,226,234,226,252,235,221,226,235,226,242,235,221,226,232,226,233,235,221,226,238,226,214,235,221,226,239,226,210,235,221,226,236,226,240,235,221,226,237,226,249,235,221,226,226,226,203,235,221,226,227,226,224,235,221,226,213,226,214,235,221,226,210,226,212,235,221,226,220,226,252,235,221,226,225,226,213,235,221,226,230,226,195,235,221,226,201,226,220,235,221,226,217,226,217,235,221,226,199,226,210,235,221,226,231,226,214,235,221,226,228,226,213,235,221,226,219,226,249,235,221,226,195,226,229,235,221,226,240,226,210,235,221,226,242,226,214,235,221,226,154,226,219,235,221,226,233,226,249,235,221,226,197,226,203,235,221,226,252,226,155,235,221,226,152,226,210,235,221,226,203,226,214,235,221,226,229,226,233,235,221,226,205,226,203,235,221,226,155,226,195,235,221,226,249,226,240,235,221,226,153,226,214,235,226,158,204,216,225,216,250,221,226,218,250,221,226,159,232,219,250,221,226,218,226,253,235,221,226,216,226,154,235,221,226,222,226,242,235,221,226,223,226,238,235,221,226,221,226,251,235,221,226,211,226,244,235,226,158,204,216,235,221,226,156,232,219,250,221,226,218,226,197,235,221,226,216,226,154,235,221,226,222,226,242,235,221,226,223,226,238,235,221,226,221,226,240,235,221,226,211,226,205,235,226,158,204,216,235,221,226,157,250,221,226,218,226,146,235,235,221,226,147,250,221,226,218,226,144,235,235,235,221,226,216,250,221,226,159,232,219,250,221,226,218,226,244,235,221,226,216,226,199,235,221,226,222,226,249,235,221,226,223,226,210,235,221,226,221,226,210,235,221,226,211,226,145,235,221,226,209,226,255,235,221,226,215,226,239,235,221,226,212,226,145,235,221,226,202,226,246,235,221,226,200,226,220,235,221,226,206,226,220,235,226,158,204,216,235,221,226,156,232,219,250,221,226,218,226,205,235,221,226,216,226,199,235,221,226,222,226,249,235,221,226,223,226,210,235,221,226,221,226,210,235,221,226,211,226,221,235,221,226,209,226,233,235,221,226,215,226,239,235,221,226,212,226,221,235,221,226,202,226,203,235,221,226,200,226,220,235,221,226,206,226,220,235,226,158,204,216,235,221,226,157,250,221,226,218,226,150,235,235,221,226,147,250,221,226,218,226,151,235,235,235,221,226,222,250,221,226,159,232,219,250,221,226,218,226,253,235,221,226,216,226,203,235,221,226,222,226,213,235,221,226,223,226,197,235,221,226,221,226,249,235,221,226,211,226,213,235,221,226,209,226,145,235,221,226,215,226,234,235,221,226,212,226,233,235,221,226,202,226,220,235,221,226,200,226,195,235,221,226,206,226,213,235,221,226,204,226,249,235,226,158,204,216,235,221,226,156,232,219,250,221,226,218,226,197,235,221,226,216,226,203,235,221,226,222,226,213,235,221,226,223,226,197,235,221,226,221,226,249,235,221,226,211,226,213,235,221,226,209,226,221,235,221,226,215,226,249,235,221,226,212,226,233,235,221,226,202,226,220,235,221,226,200,226,195,235,221,226,206,226,213,235,221,226,204,226,249,235,226,158,204,216,235,221,226,157,250,221,226,218,226,148,235,235,221,226,147,250,221,226,218,226,149,235,235,235,221,226,223,250,221,226,159,232,219,250,221,226,218,226,245,235,221,226,216,226,249,235,221,226,222,226,203,235,221,226,223,226,217,235,221,226,221,226,219,235,221,226,211,226,145,235,221,226,209,226,202,235,221,226,215,226,249,235,221,226,212,226,240,235,221,226,202,226,203,235,221,226,200,226,154,235,221,226,206,226,217,235,221,226,204,226,239,235,226,158,204,216,235,221,226,156,232,219,250,221,226,218,226,155,235,221,226,216,226,249,235,221,226,222,226,203,235,221,226,223,226,217,235,221,226,221,226,219,235,221,226,211,226,221,235,221,226,209,226,220,235,221,226,215,226,249,235,221,226,212,226,240,235,221,226,202,226,203,235,221,226,200,226,154,235,221,226,206,226,217,235,221,226,204,226,239,235,226,158,204,216,235,221,226,157,250,221,226,218,226,138,235,235,221,226,147,250,221,226,218,226,139,235,221,226,216,226,136,235,235,235,221,226,221,250,221,226,159,232,219,250,221,226,218,226,212,235,221,226,216,226,199,235,221,226,222,226,213,235,221,226,223,226,230,235,221,226,221,226,195,235,221,226,211,226,230,235,221,226,209,226,249,235,221,226,215,226,145,235,221,226,212,226,222,235,221,226,202,226,242,235,221,226,200,226,199,235,221,226,206,226,213,235,221,226,204,226,145,235,221,226,194,226,250,235,221,226,192,226,155,235,221,226,193,226,249,235,221,226,198,226,203,235,221,226,196,226,210,235,226,158,204,216,235,221,226,156,232,219,250,221,226,218,226,210,235,221,226,216,226,199,235,221,226,222,226,213,235,221,226,223,226,230,235,221,226,221,226,195,235,221,226,211,226,230,235,221,226,209,226,249,235,221,226,215,226,221,235,221,226,212,226,239,235,221,226,202,226,242,235,221,226,200,226,199,235,221,226,206,226,213,235,221,226,204,226,221,235,221,226,194,226,195,235,221,226,192,226,155,235,221,226,193,226,249,235,221,226,198,226,203,235,221,226,196,226,210,235,226,158,204,216,235,221,226,157,250,221,226,218,226,137,235,235,221,226,147,250,221,226,218,226,142,235,235,235,225,217,250,225,222,250,225,223,250,225,220,244,143,232,217,249,219,217,225,211,225,210,225,221,255,221,210,211,240,208,240,209,232,221,232,210,232,211,249,216,216,225,209,225,208,232,208,225,211,232,208,242,223,198,1691,244,140,226,141,216,232,220,232,209,226,159,216,204,216,252,219,244,143,232,209,226,157,216,249,219,217,225,212,225,215,225,214,255,214,215,212,240,213,240,202,232,214,232,215,232,212,249,216,216,225,202,225,213,232,213,225,212,232,213,242,223,198,1321,232,222,232,202,232,209,235,219,1301,244,143,232,209,226,147,216,249,219,217,225,201,225,200,225,203,255,203,200,201,240,206,240,207,232,203,232,200,232,201,249,216,216,225,207,225,206,232,206,225,201,232,206,242,223,198,1777,232,223,232,207,232,209,235,219,1757,240,214,240,215,240,212,240,213,240,202,240,203,240,200,240,201,240,206,240,207,219,1354,232,222,244,130,226,131,216,216,221,206,198,1677,252,219,232,223,244,130,226,128,216,216,225,204,226,192,226,192,236,226,129,152,221,198,1714,252,219,232,204,198,1875,232,216,232,204,226,156,216,232,219,250,221,226,218,226,134,235,221,226,216,226,230,235,221,226,222,226,135,235,226,158,204,216,253,244,132,244,133,226,186,216,249,218,-1,230,219,205,205,205,225,205,244,187,247,216,249,219,216,225,195,225,194,226,206,226,206,236,226,184,152,221,198,1645,252,219,232,194,206,198,1887,244,185,232,219,250,221,226,218,226,218,235,221,226,216,226,212,235,221,226,222,226,240,235,221,226,223,226,249,235,221,226,221,226,203,235,221,226,211,226,145,235,221,226,209,226,196,235,221,226,215,226,199,235,221,226,212,226,197,235,221,226,202,226,209,235,221,226,200,226,145,235,221,226,206,226,247,235,221,226,204,226,203,235,221,226,194,226,195,235,221,226,192,226,154,235,221,226,193,226,249,235,221,226,198,226,155,235,221,226,196,226,145,235,221,226,250,226,217,235,221,226,251,226,242,235,221,226,248,226,145,235,221,226,254,226,154,235,221,226,255,226,242,235,221,226,253,226,203,235,221,226,243,226,155,235,221,226,241,226,145,235,226,158,204,216,232,204,226,159,216,232,219,250,221,226,218,226,208,235,221,226,216,226,145,235,226,158,204,216,244,132,232,195,204,219,205,205,205,204,219,252,219,219,1887,155,218,219,1875,244,187,247,217,249,219,216,225,193,225,192,226,209,226,209,236,226,228,152,221,198,1796,252,219,232,192,221,198,1806,252,219,244,190,232,193,204,219,232,219,250,221,226,218,226,217,235,221,226,216,226,203,235,221,226,222,226,197,235,221,226,223,226,154,235,221,226,221,226,249,235,226,158,204,216,152,221,198,1796,252,219,232,193,226,191,216,198,2421,232,193,221,226,191,216,248,250,221,226,188,232,219,250,221,226,218,226,212,235,221,226,216,226,240,235,221,226,222,226,249,235,221,226,223,226,203,235,221,226,221,226,145,235,221,226,211,226,212,235,221,226,209,226,252,235,221,226,215,226,213,235,221,226,212,226,195,235,221,226,202,226,220,235,221,226,200,226,217,235,221,226,206,226,210,235,221,226,204,226,145,235,221,226,194,226,196,235,221,226,192,226,199,235,221,226,193,226,197,235,226,158,204,216,235,221,226,189,232,219,250,221,226,218,226,244,235,221,226,216,226,203,235,221,226,222,226,233,235,221,226,223,226,249,235,221,226,221,226,145,235,221,226,211,226,240,235,221,226,209,226,242,235,221,226,215,226,217,235,221,226,212,226,145,235,221,226,202,226,210,235,221,226,200,226,199,235,221,226,206,226,220,235,221,226,204,226,220,235,221,226,194,226,242,235,221,226,192,226,213,235,221,226,193,226,217,235,221,226,198,226,249,235,221,226,196,226,155,235,221,226,250,226,145,235,221,226,251,226,239,235,221,226,248,226,249,235,221,226,254,226,217,235,221,226,255,226,145,235,221,226,253,226,178,235,221,226,243,226,244,235,221,226,241,226,203,235,221,226,246,226,233,235,221,226,247,226,249,235,221,226,244,226,250,235,221,226,245,226,155,235,221,226,234,226,208,235,221,226,235,226,145,235,226,158,204,216,244,132,244,130,226,131,216,204,219,232,219,250,221,226,218,226,179,235,221,226,216,226,207,235,221,226,222,226,145,235,221,226,223,226,212,235,221,226,221,226,199,235,221,226,211,226,220,235,221,226,209,226,220,235,221,226,215,226,242,235,221,226,212,226,213,235,221,226,202,226,217,235,221,226,200,226,249,235,221,226,206,226,155,235,221,226,204,226,208,235,221,226,194,226,145,235,226,158,204,216,253,244,140,226,176,216,232,220,232,219,250,221,226,218,226,177,235,221,226,216,226,145,235,226,158,249,216,-1,230,219,205,205,205,235,221,226,182,226,211,235,204,216,252,219,219,2969,244,185,232,219,250,221,226,218,226,218,235,221,226,216,226,212,235,221,226,222,226,240,235,221,226,223,226,249,235,221,226,221,226,203,235,221,226,211,226,145,235,221,226,209,226,196,235,221,226,215,226,199,235,221,226,212,226,197,235,221,226,202,226,209,235,221,226,200,226,145,235,221,226,206,226,244,235,221,226,204,226,203,235,221,226,194,226,233,235,221,226,192,226,249,235,221,226,193,226,145,235,221,226,198,226,240,235,221,226,196,226,242,235,221,226,250,226,217,235,221,226,251,226,145,235,221,226,248,226,210,235,221,226,254,226,199,235,221,226,255,226,220,235,221,226,253,226,220,235,221,226,243,226,242,235,221,226,241,226,213,235,221,226,246,226,217,235,221,226,247,226,249,235,221,226,244,226,155,235,221,226,245,226,145,235,221,226,234,226,239,235,221,226,235,226,249,235,221,226,232,226,217,235,221,226,238,226,145,235,221,226,239,226,178,235,221,226,236,226,244,235,221,226,237,226,203,235,221,226,226,226,233,235,221,226,227,226,249,235,221,226,213,226,250,235,221,226,210,226,155,235,221,226,220,226,208,235,221,226,225,226,145,235,226,158,204,216,244,132,244,130,226,131,216,204,219,232,219,250,221,226,218,226,179,235,221,226,216,226,207,235,221,226,222,226,145,235,221,226,223,226,212,235,221,226,221,226,199,235,221,226,211,226,220,235,221,226,209,226,220,235,221,226,215,226,242,235,221,226,212,226,213,235,221,226,202,226,217,235,221,226,200,226,249,235,221,226,206,226,155,235,221,226,204,226,208,235,221,226,194,226,145,235,226,158,204,216,253,244,140,226,176,216,232,220,232,219,250,221,226,218,226,177,235,221,226,216,226,145,235,226,158,249,216,-1,230,219,205,205,205,204,219,252,219,155,218}
+return _l10I00(__OI23,_1O124,_l00O1,_10_25)
